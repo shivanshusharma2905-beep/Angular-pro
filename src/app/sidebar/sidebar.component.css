@@ -1,0 +1,88 @@
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #007bff, #0056b3); 
+  color: #fff;
+  padding: 15px 10px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
+.sidebar.collapsed {
+  width: 70px; 
+}
+
+.toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  font-size: 22px;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+.toggle-btn:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  margin: 8px 0;
+}
+
+li a {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  text-decoration: none;
+  color: #fff;
+  border-radius: 8px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+li a .icon {
+  width: 30px;
+  text-align: center;
+  font-size: 18px;
+}
+
+li a .label {
+  margin-left: 12px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateX(4px);
+}
+
+li a.active {
+  background-color:transparent;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+.sidebar.collapsed li a .label {
+  display: none; /* Hide labels when collapsed */
+}
+
+.sidebar.collapsed .toggle-btn {
+  font-size: 24px;
+}

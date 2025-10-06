@@ -1,0 +1,20 @@
+<nav class="navbar">
+  <div class="nav-left">
+    <a class="brand" routerLink="/">Shiwansh Solution</a>
+    <a routerLink="/" routerLinkActive="active">Home</a>
+    <a routerLink="/service" routerLinkActive="active">Service</a>
+    <a routerLink="/about" routerLinkActive="active">About</a>
+  </div>
+
+  <div class="nav-right">
+    <a routerLink="/login" routerLinkActive="active" class="btn login-btn">Login</a>
+    <a routerLink="/signup" routerLinkActive="active" class="btn signup-btn">Signup</a>
+  </div>
+</nav>
+
+<div style="display: flex;">
+  <app-sidebar></app-sidebar>
+  <div style="flex: 1; padding: 20px;">
+    <router-outlet></router-outlet>
+  </div>
+</div>

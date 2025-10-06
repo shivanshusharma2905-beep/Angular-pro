@@ -1,0 +1,80 @@
+<div class="sidebar" [class.collapsed]="isCollapsed">
+  <button class="toggle-btn" (click)="toggleSidebar()">
+    {{ isCollapsed ? '➡️' : '⬅️' }}
+  </button>
+
+  <ul>
+    <li>
+      <a routerLink="/language" routerLinkActive="active">
+        <span class="icon">🌐  </span>
+        <span class="label">  Language</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/country" routerLinkActive="active">
+        <span class="icon">🏳️  </span>
+        <span class="label">  Country</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/state" routerLinkActive="active">
+        <span class="icon">📍  </span>
+        <span class="label">  State</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/district" routerLinkActive="active">
+        <span class="icon">🏘️  </span>
+        <span class="label">  District</span>
+      </a>
+    </li>
+      <li>
+      <a routerLink="/image" routerLinkActive="active">
+        <span class="icon">📷</span>
+        <span class="label">Image Upload</span>
+      </a>
+    </li>
+      <li>
+      <a routerLink="/radio" routerLinkActive="active">
+        <span class="icon">📻 </span>
+        <span class="label">  Radio Button</span>
+      </a>
+    </li>
+      <li>
+      <a routerLink="/searching" routerLinkActive="active">
+        <span class="icon">🔍 </span>
+        <span class="label">  Searching</span>
+      </a>
+    </li>
+      <li>
+      <a routerLink="/pagination" routerLinkActive="active">
+        <span class="icon">📃 </span>
+        <span class="label">  Pagination</span>
+      </a>
+    </li>
+      <li>
+      <a routerLink="/export" routerLinkActive="active">
+        <span class="icon">📂 </span>
+        <span class="label">  Export CSV</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/checkbox" routerLinkActive="active">
+        <span class="icon">✅ </span>
+        <span class="label"> Checkbox</span>
+      </a>
+    </li>
+      <li>
+      <a routerLink="/dropdown" routerLinkActive="active">
+        <span class="icon">⬇️</span>
+        <span class="label"> Multi Select Dropdown</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/authentication" routerLinkActive="active">
+        <span class="icon">🔒</span>
+        <span class="label"> Authentication</span>
+      </a>
+    </li>
+  </ul>
+</div>

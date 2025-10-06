@@ -1,0 +1,30 @@
+<div class="container mt-4">
+  <h2 class="text-info">🗣️ Manage Language</h2>
+
+  <div class="input-group mb-3 mt-3">
+    <input type="text" class="form-control me-3" style="max-width: 300px;" placeholder="Enter language" [(ngModel)]="newLanguage">
+    <button class="btn btn-primary me-3" style="width: 100px;" (click)="addLanguage()">Submit</button>
+        <button class="btn btn-secondary" style="width: 100px;" (click)="resetForm()">Reset</button>
+
+  </div>
+
+  <table class="table table-bordered table-hover mt-3">
+    <thead class="table-dark">
+      <tr>
+        <th>Sr. No</th>
+        <th>Language Name</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let lang of languages; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ lang }}</td>
+        <td>
+          <button class="btn btn-warning btn-sm me-2" (click)="editLanguage(i)">Edit</button>
+          <button class="btn btn-danger btn-sm" (click)="deleteLanguage(i)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

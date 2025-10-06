@@ -1,0 +1,39 @@
+import { Routes } from '@angular/router';
+import { HomeComponent } from './pages/home/home.component';
+import { AboutComponent } from './pages/about/about.component';
+import { ServiceComponent } from './pages/service/service.component';
+import { LoginComponent } from './auth/login/login.component';
+import { SignupComponent } from './auth/signup/signup.component';
+import { LanguageComponent } from './language/language.component';
+import { CountryComponent } from './country/country.component';
+import { StateComponent } from './state/state.component';
+import { DistrictComponent } from './district/district.component';
+import { ImageComponent } from './pages/image/image.component';
+import { RadioComponent } from './pages/radio/radio.component';
+import { SearchingComponent } from './pages/searching/searching.component';
+import { PaginationComponent } from './pages/pagination/pagination.component';
+import { ExportComponent } from './pages/export/export.component';
+import { CheckboxComponent } from './pages/checkbox/checkbox.component';
+import { DropdownComponent } from './pages/dropdown/dropdown.component';
+import { AuthenticationComponent } from './pages/authentication/authentication.component';
+
+export const routes: Routes = [
+  { path: '', component: HomeComponent },
+  { path: 'about', component: AboutComponent },
+  { path: 'service', component: ServiceComponent },
+  { path: 'login', component: LoginComponent },
+  { path: 'signup', component: SignupComponent },
+  { path: 'language', component: LanguageComponent },
+  { path: 'country', component: CountryComponent },
+  { path: 'state', component: StateComponent },
+  { path: 'district', component: DistrictComponent },
+    { path: 'image', component: ImageComponent },
+  { path: 'radio', component: RadioComponent },
+  { path: 'searching', component: SearchingComponent },
+  { path: 'pagination', component: PaginationComponent },
+  { path: 'export', component: ExportComponent },
+  { path: 'checkbox', component: CheckboxComponent },
+  { path: 'dropdown', component: DropdownComponent },
+  { path: 'authentication', component: AuthenticationComponent }
+
+];

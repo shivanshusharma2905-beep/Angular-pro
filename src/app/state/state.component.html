@@ -1,0 +1,51 @@
+<div class="container mt-4">
+  <h2 class="text-primary text-center">🏞️ Manage State</h2>
+
+  <div class="row mb-3 mt-3 align-items-center">
+    <div class="col-md-4 mb-2">
+      <select class="form-select" [(ngModel)]="selectedCountry">
+        <option value="" disabled selected>Select Country</option>
+        <option *ngFor="let country of countries" [value]="country">
+          {{ country }}
+        </option>
+      </select>
+    </div>
+
+    <div class="col-md-8 me-3 d-flex gap-2">
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Enter state name"
+        [(ngModel)]="newState"
+      />
+      <button class="btn btn-primary" (click)="addState()">Submit</button>
+      <button class="btn btn-secondary" (click)="resetForm()">Reset</button>
+    </div>
+  </div>
+
+  <table class="table table-bordered table-hover mt-3">
+    <thead class="table-dark">
+      <tr>
+        <th>Sr. No</th>
+        <th>Country</th>
+        <th>State Name</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of statesList; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ s.country }}</td>
+        <td>{{ s.name }}</td>
+        <td>
+          <button class="btn btn-warning btn-sm me-2" (click)="editState(i)">
+            Edit
+          </button>
+          <button class="btn btn-danger btn-sm" (click)="deleteState(i)">
+            Delete
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
